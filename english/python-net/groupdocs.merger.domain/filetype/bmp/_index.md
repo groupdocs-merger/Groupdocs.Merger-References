@@ -1,18 +1,17 @@
-﻿---
-title: BMP property
+---
+title: BMP field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Bitmap Image File (.bmp) represent files that are used to store bitmap digital images."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/bmp/
 is_root: false
-weight: 100
+weight: 3210
 ---
 
-## BMP property
 
+## BMP field
 
-Bitmap Image File (.bmp) represent files that are used to store bitmap digital images. Learn more about this file format [here](https://docs.fileformat.com/image/bmp).
+Bitmap Image File (.bmp) represent files that are used to store bitmap digital images. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

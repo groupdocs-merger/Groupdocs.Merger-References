@@ -1,28 +1,20 @@
-﻿---
-title: License constructor
+---
+title: __init__ constructor
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Constructor for the License class — GroupDocs.Merger for Python via .NET."
 type: docs
 url: /python-net/groupdocs.merger/license/__init__/
 is_root: false
 weight: 10
 ---
 
-## __init__ {#}
 
-Constructs a new instance of License
-
-
+## __init__
 
 ```python
 def __init__(self):
     ...
 ```
 
-
-
-
-
 ### See Also
-* module [`groupdocs.merger`](../../)
-* class [`License`](/merger/python-net/groupdocs.merger/license)
+* class [`License`](/merger/python-net/groupdocs.merger/license/)

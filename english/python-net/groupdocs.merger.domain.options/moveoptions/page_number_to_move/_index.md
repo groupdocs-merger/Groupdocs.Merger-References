@@ -1,7 +1,7 @@
 ---
 title: page_number_to_move property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The page number to move."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/moveoptions/page_number_to_move/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## page_number_to_move property
+
+The page number to move.
 
 ### Definition:
 ```python

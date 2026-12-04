@@ -1,18 +1,17 @@
-﻿---
-title: UNKNOWN property
+---
+title: UNKNOWN field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Represents unknown file type."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/unknown/
 is_root: false
-weight: 570
+weight: 3010
 ---
 
-## UNKNOWN property
 
+## UNKNOWN field
 
 Represents unknown file type.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

@@ -1,18 +1,17 @@
-﻿---
-title: TIF property
+---
+title: TIF field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Tagged Image File (.tif)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/tif/
 is_root: false
-weight: 530
+weight: 3260
 ---
 
-## TIF property
 
+## TIF field
 
 Tagged Image File (.tif)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

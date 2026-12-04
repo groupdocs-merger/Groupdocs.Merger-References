@@ -1,7 +1,7 @@
 ---
 title: column_index property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The upper left column index."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/olespreadsheetoptions/column_index/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## column_index property
+
+The upper left column index.
 
 ### Definition:
 ```python

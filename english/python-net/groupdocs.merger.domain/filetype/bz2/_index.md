@@ -1,18 +1,17 @@
-﻿---
-title: BZ2 property
+---
+title: BZ2 field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Bzip2 Compressed File (.bz2)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/bz2/
 is_root: false
-weight: 110
+weight: 3070
 ---
 
-## BZ2 property
 
+## BZ2 field
 
 Bzip2 Compressed File (.bz2)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

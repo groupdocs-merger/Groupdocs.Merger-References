@@ -1,18 +1,17 @@
-﻿---
-title: ZIP property
+---
+title: ZIP field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Zipped File (.zip)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/zip/
 is_root: false
-weight: 800
+weight: 3020
 ---
 
-## ZIP property
 
+## ZIP field
 
 Zipped File (.zip)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

@@ -1,19 +1,17 @@
-﻿---
-title: PDF property
+---
+title: PDF field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Portable Document Format File (.pdf) isa file format that was to introduced as a standard for representation of documents and other reference material in a format that is independent of application…"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/pdf/
 is_root: false
-weight: 370
+weight: 3370
 ---
 
-## PDF property
 
+## PDF field
 
-Portable Document Format File (.pdf) isa file format that was to introduced as a standard for representation of documents and other reference material in a format that is independent of application software, hardware as well as Operating System.
-Learn more about this file format [here](https://docs.fileformat.com/view/pdf).
+Portable Document Format File (.pdf) isa file format that was to introduced as a standard for representation of documents and other reference material in a format that is independent of application software, hardware as well as Operating System. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

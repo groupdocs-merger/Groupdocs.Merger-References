@@ -1,18 +1,17 @@
-﻿---
-title: PPSM property
+---
+title: PPSM field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "PowerPoint Open XML Macro-Enabled Slide (.ppsm)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/ppsm/
 is_root: false
-weight: 400
+weight: 3470
 ---
 
-## PPSM property
 
+## PPSM field
 
 PowerPoint Open XML Macro-Enabled Slide (.ppsm)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

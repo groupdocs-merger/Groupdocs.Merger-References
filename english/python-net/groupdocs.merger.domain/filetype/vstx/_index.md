@@ -1,19 +1,17 @@
-﻿---
-title: VSTX property
+---
+title: VSTX field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Visio Drawing Template (.vstx) are drawing template files created with Microsoft Visio 2013 and above."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/vstx/
 is_root: false
-weight: 670
+weight: 3140
 ---
 
-## VSTX property
 
+## VSTX field
 
-Visio Drawing Template (.vstx) are drawing template files created with Microsoft Visio 2013 and above. These VSTX files provide starting point for creating Visio drawings, saved as .VSDX files, with default layout and settings. 
-Learn more about this file format [here](https://docs.fileformat.com/image/vstx).
+Visio Drawing Template (.vstx) are drawing template files created with Microsoft Visio 2013 and above. These VSTX files provide starting point for creating Visio drawings, saved as .VSDX files, with default layout and settings. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

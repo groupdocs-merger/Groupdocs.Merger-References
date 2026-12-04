@@ -1,18 +1,17 @@
-﻿---
-title: PPTM property
+---
+title: PPTM field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "PowerPoint Open XML Macro-Enabled Presentation"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/pptm/
 is_root: false
-weight: 430
+weight: 3460
 ---
 
-## PPTM property
 
+## PPTM field
 
 PowerPoint Open XML Macro-Enabled Presentation
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

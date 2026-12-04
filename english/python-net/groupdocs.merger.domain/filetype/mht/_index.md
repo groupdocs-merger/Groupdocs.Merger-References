@@ -1,19 +1,17 @@
-﻿---
-title: MHT property
+---
+title: MHT field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "MHTML Web Archive (.mht) is a web page archive format that can be created by a number of different applications."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/mht/
 is_root: false
-weight: 280
+weight: 3340
 ---
 
-## MHT property
 
+## MHT field
 
-MHTML Web Archive (.mht) is a web page archive format that can be created by a number of different applications. 
-Learn more about this file format [here](https://docs.fileformat.com/web/mhtml).
+MHTML Web Archive (.mht) is a web page archive format that can be created by a number of different applications. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

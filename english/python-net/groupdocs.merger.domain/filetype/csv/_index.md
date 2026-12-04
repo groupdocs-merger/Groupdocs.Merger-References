@@ -1,19 +1,17 @@
-﻿---
-title: CSV property
+---
+title: CSV field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Comma Separated Values File (.csv) represents plain text files that contain records of data with comma separated values."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/csv/
 is_root: false
-weight: 120
+weight: 3540
 ---
 
-## CSV property
 
+## CSV field
 
-Comma Separated Values File (.csv) represents plain text files that contain records of data with comma separated values.
-Learn more about this file format [here](https://docs.fileformat.com/spreadsheet/csv).
+Comma Separated Values File (.csv) represents plain text files that contain records of data with comma separated values. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

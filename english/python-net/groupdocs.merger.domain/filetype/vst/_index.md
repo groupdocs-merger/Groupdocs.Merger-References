@@ -1,18 +1,17 @@
-﻿---
-title: VST property
+---
+title: VST field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Visio Drawing Template (.vst)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/vst/
 is_root: false
-weight: 650
+weight: 3080
 ---
 
-## VST property
 
+## VST field
 
 Visio Drawing Template (.vst)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

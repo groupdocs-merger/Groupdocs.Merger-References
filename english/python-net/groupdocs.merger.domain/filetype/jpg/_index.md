@@ -1,18 +1,17 @@
-﻿---
-title: JPG property
+---
+title: JPG field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "JPEG Image (.jpg)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/jpg/
 is_root: false
-weight: 270
+weight: 3220
 ---
 
-## JPG property
 
+## JPG field
 
 JPEG Image (.jpg)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

@@ -1,7 +1,7 @@
 ---
 title: mode property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The mode for the page orientation."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/orientationoptions/mode/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## mode property
+
+The mode for the page orientation.
 
 ### Definition:
 ```python

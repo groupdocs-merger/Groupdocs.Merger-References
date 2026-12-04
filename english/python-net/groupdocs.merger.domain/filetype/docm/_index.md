@@ -1,19 +1,17 @@
-﻿---
-title: DOCM property
+---
+title: DOCM field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Word Open XML Macro-Enabled Document (.docm) files are Microsoft Word 2007 or higher generated documents with the ability to run macros."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/docm/
 is_root: false
-weight: 140
+weight: 3630
 ---
 
-## DOCM property
 
+## DOCM field
 
-Word Open XML Macro-Enabled Document (.docm) files are Microsoft Word 2007 or higher generated documents with the ability to run macros.
-Learn more about this file format [here](https://docs.fileformat.com/word-processing/docm).
+Word Open XML Macro-Enabled Document (.docm) files are Microsoft Word 2007 or higher generated documents with the ability to run macros. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

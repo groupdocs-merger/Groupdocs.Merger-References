@@ -1,7 +1,7 @@
 ---
 title: x property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The X coordinate of the embedded object frame."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/iolepresentationoptions/x/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2060
 
 
 ## x property
+
+The X coordinate of the embedded object frame.
 
 ### Definition:
 ```python

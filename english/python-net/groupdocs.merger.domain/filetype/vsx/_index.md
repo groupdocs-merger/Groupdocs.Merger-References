@@ -1,19 +1,17 @@
-﻿---
-title: VSX property
+---
+title: VSX field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Visio Stencil XML File (.vsx) refers to stencils that consist of drawings and shapes that are used for creating diagrams in Microsoft Visio."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/vsx/
 is_root: false
-weight: 680
+weight: 3170
 ---
 
-## VSX property
 
+## VSX field
 
-Visio Stencil XML File (.vsx) refers to stencils that consist of drawings and shapes that are used for creating diagrams in Microsoft Visio. VSX files are saved in XML file format and was supported till Visio 2013.
-Learn more about this file format [here](https://docs.fileformat.com/image/vsx).
+Visio Stencil XML File (.vsx) refers to stencils that consist of drawings and shapes that are used for creating diagrams in Microsoft Visio. VSX files are saved in XML file format and was supported till Visio 2013. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

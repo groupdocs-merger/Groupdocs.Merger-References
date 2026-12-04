@@ -1,18 +1,17 @@
-﻿---
-title: TAR property
+---
+title: TAR field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Consolidated Unix File Archive (.tar)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/tar/
 is_root: false
-weight: 510
+weight: 3050
 ---
 
-## TAR property
 
+## TAR field
 
 Consolidated Unix File Archive (.tar)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

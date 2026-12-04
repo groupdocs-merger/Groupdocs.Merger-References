@@ -1,7 +1,7 @@
 ---
 title: line_numbers property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The line numbers for text splitting."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/textsplitoptions/line_numbers/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## line_numbers property
+
+The line numbers for text splitting.
 
 ### Definition:
 ```python

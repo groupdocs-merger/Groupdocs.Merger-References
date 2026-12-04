@@ -1,19 +1,17 @@
-﻿---
-title: XLT property
+---
+title: XLT field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Excel Template File (.xlt) are template files created with Microsoft Excel which is a spreadsheet application which comes as part of Microsoft Office suite."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/xlt/
 is_root: false
-weight: 760
+weight: 3590
 ---
 
-## XLT property
 
+## XLT field
 
-Excel Template File (.xlt) are template files created with Microsoft Excel which is a spreadsheet application which comes as part of Microsoft Office suite.  Microsoft Office 97-2003 supported creating new XLT files as well as opening these. 
-Learn more about this file format [here](https://docs.fileformat.com/spreadsheet/xlt).
+Excel Template File (.xlt) are template files created with Microsoft Excel which is a spreadsheet application which comes as part of Microsoft Office suite. Microsoft Office 97-2003 supported creating new XLT files as well as opening these. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

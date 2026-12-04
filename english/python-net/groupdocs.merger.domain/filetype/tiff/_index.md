@@ -1,18 +1,17 @@
-﻿---
-title: TIFF property
+---
+title: TIFF field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Tagged Image File Format (.tiff)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/tiff/
 is_root: false
-weight: 540
+weight: 3270
 ---
 
-## TIFF property
 
+## TIFF field
 
 Tagged Image File Format (.tiff)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

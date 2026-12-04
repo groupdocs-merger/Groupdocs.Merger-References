@@ -1,7 +1,7 @@
 ---
 title: left property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The left coordinate of the Ole object image."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/olewordprocessingoptions/left/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2040
 
 
 ## left property
+
+The left coordinate of the Ole object image.
 
 ### Definition:
 ```python

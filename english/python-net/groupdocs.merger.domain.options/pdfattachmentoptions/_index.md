@@ -1,35 +1,32 @@
 ---
 title: PdfAttachmentOptions class
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Provides options to attach the embedded object to PDF."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/pdfattachmentoptions/
 is_root: false
-weight: 460
+weight: 490
 ---
 
 
 ## PdfAttachmentOptions class
+
+Provides options to attach the embedded object to PDF.
 
 The PdfAttachmentOptions type exposes the following members:
 
 ### Constructors
 | Constructor | Description |
 | :- | :- |
-| [__init__](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/__init__/) |  |
-
-### Methods
-| Method | Description |
-| :- | :- |
-| [_init_byte_array_string](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/_init_byte_array_string/#object_data-extension) |  |
-| [_init_string](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/_init_string/#file_path) |  |
+| [__init__](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/__init__/#object_data-extension) | Initializes a new instance of the PdfAttachmentOptions class. |
+| [__init__](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/__init__/#file_path) | Initializes a new PdfAttachmentOptions instance. |
 
 ### Properties
 | Property | Description |
 | :- | :- |
-| [extension](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/extension/) |  |
-| [object_data](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/object_data/) |  |
-| [page_number](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/page_number/) |  |
+| [extension](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/extension/) | The extension of the embedded object. |
+| [object_data](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/object_data/) | The data of the embedded object. |
+| [page_number](/merger/python-net/groupdocs.merger.domain.options/pdfattachmentoptions/page_number/) | The page number for inserting the embedded object. |
 
 ### See Also
 * module [`groupdocs.merger.domain.options`](/merger/python-net/groupdocs.merger.domain.options/)

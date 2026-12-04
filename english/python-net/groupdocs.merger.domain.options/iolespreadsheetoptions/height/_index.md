@@ -1,7 +1,7 @@
 ---
 title: height property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The height of the embedded object size."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/iolespreadsheetoptions/height/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2030
 
 
 ## height property
+
+The height of the embedded object size.
 
 ### Definition:
 ```python

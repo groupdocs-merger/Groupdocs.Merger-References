@@ -1,7 +1,7 @@
 ---
 title: y property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The Y coordinate of the embedded object frame."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/iolepresentationoptions/y/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2070
 
 
 ## y property
+
+The Y coordinate of the embedded object frame.
 
 ### Definition:
 ```python

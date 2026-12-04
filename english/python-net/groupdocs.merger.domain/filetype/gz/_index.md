@@ -1,18 +1,17 @@
-﻿---
-title: GZ property
+---
+title: GZ field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "G-Zip Compressed File (.gz)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/gz/
 is_root: false
-weight: 240
+weight: 3030
 ---
 
-## GZ property
 
+## GZ field
 
 G-Zip Compressed File (.gz)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

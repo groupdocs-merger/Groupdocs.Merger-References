@@ -1,18 +1,17 @@
-﻿---
-title: EMF property
+---
+title: EMF field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Windows Enhanced Metafile (.emf)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/emf/
 is_root: false
-weight: 190
+weight: 3310
 ---
 
-## EMF property
 
+## EMF field
 
 Windows Enhanced Metafile (.emf)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

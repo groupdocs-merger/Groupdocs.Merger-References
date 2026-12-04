@@ -1,19 +1,17 @@
-﻿---
-title: ODT property
+---
+title: ODT field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "OpenDocument Text Document (.odt) files are type of documents created with word processing applications that are based on OpenDocument Text File format."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/odt/
 is_root: false
-weight: 330
+weight: 3700
 ---
 
-## ODT property
 
+## ODT field
 
-OpenDocument Text Document (.odt) files are type of documents created with word processing applications that are based on OpenDocument Text File format. 
-Learn more about this file format [here](https://docs.fileformat.com/word-processing/odt).
+OpenDocument Text Document (.odt) files are type of documents created with word processing applications that are based on OpenDocument Text File format. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

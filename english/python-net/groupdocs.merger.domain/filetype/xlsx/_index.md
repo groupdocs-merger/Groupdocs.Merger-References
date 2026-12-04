@@ -1,19 +1,17 @@
-﻿---
-title: XLSX property
+---
+title: XLSX field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Microsoft Excel Open XML Spreadsheet (.xlsx) is a well-known format for Microsoft Excel documents that was introduced by Microsoft with the release of Microsoft Office 2007."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/xlsx/
 is_root: false
-weight: 750
+weight: 3510
 ---
 
-## XLSX property
 
+## XLSX field
 
-Microsoft Excel Open XML Spreadsheet (.xlsx) is a well-known format for Microsoft Excel documents that was introduced by Microsoft with the release of Microsoft Office 2007. 
-Learn more about this file format [here](https://docs.fileformat.com/spreadsheet/xlsx).
+Microsoft Excel Open XML Spreadsheet (.xlsx) is a well-known format for Microsoft Excel documents that was introduced by Microsoft with the release of Microsoft Office 2007. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

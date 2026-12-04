@@ -1,19 +1,17 @@
-﻿---
-title: XLSM property
+---
+title: XLSM field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Excel Open XML Macro-Enabled Spreadsheet (.xlsm) is a type of Spreasheet files that support macros."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/xlsm/
 is_root: false
-weight: 740
+weight: 3520
 ---
 
-## XLSM property
 
+## XLSM field
 
-Excel Open XML Macro-Enabled Spreadsheet (.xlsm) is a type of Spreasheet files that support macros.
-Learn more about this file format [here](https://docs.fileformat.com/spreadsheet/xlsm).
+Excel Open XML Macro-Enabled Spreadsheet (.xlsm) is a type of Spreasheet files that support macros. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

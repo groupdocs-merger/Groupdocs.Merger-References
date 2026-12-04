@@ -1,7 +1,7 @@
 ---
 title: resolution property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The image resolution."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/ipreviewoptions/resolution/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2060
 
 
 ## resolution property
+
+The image resolution.
 
 ### Definition:
 ```python

@@ -1,19 +1,17 @@
-﻿---
-title: DOTX property
+---
+title: DOTX field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Word Open XML Document Template (.dotx) are template files created by Microsoft Word to have pre-formatted settings for generation of further DOCX files."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/dotx/
 is_root: false
-weight: 180
+weight: 3650
 ---
 
-## DOTX property
 
+## DOTX field
 
-Word Open XML Document Template (.dotx) are template files created by Microsoft Word to have pre-formatted settings for generation of further DOCX files. 
-Learn more about this file format [here](https://docs.fileformat.com/word-processing/dotx).
+Word Open XML Document Template (.dotx) are template files created by Microsoft Word to have pre-formatted settings for generation of further DOCX files. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

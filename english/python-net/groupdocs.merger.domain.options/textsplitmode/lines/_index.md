@@ -1,7 +1,7 @@
 ---
 title: LINES field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Split lines"
 type: docs
 url: /python-net/groupdocs.merger.domain.options/textsplitmode/lines/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3010
 
 
 ## LINES field
+
+Split lines
 
 ### Value
 `0`

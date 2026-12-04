@@ -1,19 +1,17 @@
-﻿---
-title: TSV property
+---
+title: TSV field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Tab Separated Values File (.tsv) represents data separated with tabs in plain text format."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/tsv/
 is_root: false
-weight: 550
+weight: 3550
 ---
 
-## TSV property
 
+## TSV field
 
-Tab Separated Values File (.tsv) represents data separated with tabs in plain text format. 
-Learn more about this file format [here](https://docs.fileformat.com/spreadsheet/tsv).
+Tab Separated Values File (.tsv) represents data separated with tabs in plain text format. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

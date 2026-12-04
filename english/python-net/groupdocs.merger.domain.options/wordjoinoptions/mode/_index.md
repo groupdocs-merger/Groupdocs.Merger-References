@@ -1,7 +1,7 @@
 ---
 title: mode property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The Word join mode."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/wordjoinoptions/mode/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2020
 
 
 ## mode property
+
+The Word join mode.
 
 ### Definition:
 ```python

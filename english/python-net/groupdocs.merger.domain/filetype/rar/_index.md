@@ -1,18 +1,17 @@
-﻿---
-title: RAR property
+---
+title: RAR field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Roshal ARchive Compressed File (.rar)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/rar/
 is_root: false
-weight: 460
+weight: 3060
 ---
 
-## RAR property
 
+## RAR field
 
 Roshal ARchive Compressed File (.rar)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

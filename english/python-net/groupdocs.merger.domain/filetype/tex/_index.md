@@ -1,19 +1,17 @@
-﻿---
-title: TEX property
+---
+title: TEX field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "LaTeX Source Document (.tex) is a language that comprises of programming as well as mark-up features, used to typeset documents."
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/tex/
 is_root: false
-weight: 520
+weight: 3390
 ---
 
-## TEX property
 
+## TEX field
 
-LaTeX Source Document (.tex) is a language that comprises of programming as well as mark-up features, used to typeset documents.
-Learn more about this file format [here](https://docs.fileformat.com/page-description-language/tex).
+LaTeX Source Document (.tex) is a language that comprises of programming as well as mark-up features, used to typeset documents. Learn more about this file format here.
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

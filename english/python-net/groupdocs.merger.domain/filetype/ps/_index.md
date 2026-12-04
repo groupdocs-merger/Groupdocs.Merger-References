@@ -1,18 +1,17 @@
-﻿---
-title: PS property
+---
+title: PS field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "PostScript File (.ps)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/ps/
 is_root: false
-weight: 450
+weight: 3250
 ---
 
-## PS property
 
+## PS field
 
 PostScript File (.ps)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

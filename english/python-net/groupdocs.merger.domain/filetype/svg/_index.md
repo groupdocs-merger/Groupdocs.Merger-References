@@ -1,18 +1,17 @@
-﻿---
-title: SVG property
+---
+title: SVG field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Scalable Vector Graphics File (.svg)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/svg/
 is_root: false
-weight: 490
+weight: 3290
 ---
 
-## SVG property
 
+## SVG field
 
 Scalable Vector Graphics File (.svg)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

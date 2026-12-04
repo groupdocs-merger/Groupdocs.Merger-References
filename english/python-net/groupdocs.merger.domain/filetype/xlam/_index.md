@@ -1,18 +1,17 @@
-﻿---
-title: XLAM property
+---
+title: XLAM field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Excel Macro-Enabled Add-In (.xlam)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/xlam/
 is_root: false
-weight: 710
+weight: 3600
 ---
 
-## XLAM property
 
+## XLAM field
 
 Excel Macro-Enabled Add-In (.xlam)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)

@@ -1,7 +1,7 @@
 ---
 title: first_page_number property
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "The first page number to exchange."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/swapoptions/first_page_number/
 is_root: false
@@ -10,6 +10,8 @@ weight: 2010
 
 
 ## first_page_number property
+
+The first page number to exchange.
 
 ### Definition:
 ```python

@@ -1,15 +1,17 @@
 ---
 title: IOptions class
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Represents the base options interface."
 type: docs
 url: /python-net/groupdocs.merger.domain.options/ioptions/
 is_root: false
-weight: 140
+weight: 160
 ---
 
 
 ## IOptions class
+
+Represents the base options interface.
 
 The IOptions type exposes the following members:
 

@@ -1,18 +1,17 @@
-﻿---
-title: GIF property
+---
+title: GIF field
 second_title: GroupDocs.Merger for Python via .NET API References
-description: 
+description: "Graphical Interchange Format File (.gif)"
 type: docs
 url: /python-net/groupdocs.merger.domain/filetype/gif/
 is_root: false
-weight: 230
+weight: 3280
 ---
 
-## GIF property
 
+## GIF field
 
 Graphical Interchange Format File (.gif)
 
 ### See Also
-* module [`groupdocs.merger.domain`](../../)
-* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype)
+* class [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/)
