@@ -16,7 +16,7 @@ This guide walks you through setting up GroupDocs.Merger for Python via .NET and
 
 To proceed, make sure you have:
 
-1. **A configured environment** as described in the [System Requirements](https://docs.groupdocs.com/merger/python-net/getting-started/system-requirements/) topic.
+1. **A configured environment** as described in the [System Requirements](https://docs.groupdocs.com/merger/python-net/system-requirements/) topic.
 2. **Optionally** you may [Get a Temporary License](https://purchase.groupdocs.com/temporary-license/) to test all product features without evaluation limits.
 
 ## Set Up Your Development Environment
@@ -307,7 +307,7 @@ After running, you will find `page_1.pdf`, `page_2.pdf`, and `page_3.pdf` in the
 
 ## Next Steps
 
-- [Supported File Formats](https://docs.groupdocs.com/merger/python-net/getting-started/supported-document-formats/) — see the complete list of supported document types.
-- [Licensing](https://docs.groupdocs.com/merger/python-net/getting-started/licensing-and-subscription/) — understand licensing and evaluation limits.
+- [Supported File Formats](https://docs.groupdocs.com/merger/python-net/supported-document-formats/) — see the complete list of supported document types.
+- [Licensing](https://docs.groupdocs.com/merger/python-net/licensing-and-evaluation/) — understand licensing and evaluation limits.
 - [Developer Guide](https://docs.groupdocs.com/merger/python-net/developer-guide/) — runnable examples for every API feature.
 - [Technical Support](https://docs.groupdocs.com/merger/python-net/technical-support/) — contact support if you encounter issues.

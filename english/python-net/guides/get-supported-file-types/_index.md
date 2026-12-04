@@ -63,7 +63,7 @@ Visio Stencil File .vssx
 
 You can filter the results by format family using the boolean properties on [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/), for example `[ft for ft in supported_types if ft.is_image]` to get only image formats.
 
-Refer to the [GroupDocs.Merger API Reference](https://reference.groupdocs.com/merger/python-net/) for the full [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/) property list and the complete table of [Supported Document Formats](https://docs.groupdocs.com/merger/python-net/getting-started/supported-document-formats/).
+Refer to the [GroupDocs.Merger API Reference](https://reference.groupdocs.com/merger/python-net/) for the full [`FileType`](/merger/python-net/groupdocs.merger.domain/filetype/) property list and the complete table of [Supported Document Formats](https://docs.groupdocs.com/merger/python-net/supported-document-formats/).
 
 ## See also
 

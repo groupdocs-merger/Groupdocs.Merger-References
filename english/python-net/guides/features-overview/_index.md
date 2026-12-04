@@ -14,7 +14,7 @@ weight: 30
 
 GroupDocs.Merger for Python via .NET provides a comprehensive set of document manipulation features across **70+ supported formats** — Microsoft Office, PDF, OpenDocument, images, Visio diagrams, eBooks, archives, and more. It runs entirely on-premise, requires no third-party office applications, and ships as a pre-built wheel on Windows, Linux, and macOS.
 
-See the full list of [supported formats](https://docs.groupdocs.com/merger/python-net/getting-started/supported-document-formats/) or browse the [Developer Guide](https://docs.groupdocs.com/merger/python-net/developer-guide/) for runnable examples of every API surface.
+See the full list of [supported formats](https://docs.groupdocs.com/merger/python-net/supported-document-formats/) or browse the [Developer Guide](https://docs.groupdocs.com/merger/python-net/developer-guide/) for runnable examples of every API surface.
 
 ## Merge / Join
 
@@ -98,6 +98,10 @@ GroupDocs.Merger accepts documents from local disk, binary streams (file handles
 - Load a password-protected file — see [Load Password Protected Document](https://docs.groupdocs.com/merger/python-net/developer-guide/loading-documents/load-password-protected/).
 - Control external resources: they are denied by default, and you can allow trusted locations or decide per resource — see [Skip Loading of External Resources](https://docs.groupdocs.com/merger/python-net/skip-loading-external-resources/).
 
+## Command Line
+
+The package installs a `groupdocs-merger` command that merges documents, splits them, and extracts or removes pages without a Python script, for example `groupdocs-merger merge north-pier-report.pdf cold-store-audit.pdf -o north-pier.pdf`. See [Command Line Interface](https://docs.groupdocs.com/merger/python-net/command-line-interface/) for every subcommand and option.
+
 ## AI / LLM Integration
 
 GroupDocs.Merger is designed to be a first-class building block for AI document pipelines. The `groupdocs-merger-net` pip package ships an `AGENTS.md` file inside the wheel so AI coding assistants can discover the API surface automatically, and GroupDocs runs a public [MCP server](https://docs.groupdocs.com/mcp) for on-demand documentation lookups.
@@ -106,4 +110,4 @@ See [Agents and LLM Integration](https://docs.groupdocs.com/merger/python-net/ag
 
 ## On-Premise Deployment
 
-No cloud calls, no outbound network traffic, no Microsoft Office or Adobe Acrobat installation required. The wheel is self-contained on Windows and ships its own native runtime libraries on Linux and macOS. See [System Requirements](https://docs.groupdocs.com/merger/python-net/getting-started/system-requirements/) for the short list of optional native packages (`libgdiplus`, `libfontconfig1`).
+No cloud calls, no outbound network traffic, no Microsoft Office or Adobe Acrobat installation required. The wheel is self-contained on Windows and ships its own native runtime libraries on Linux and macOS. On Linux the engine needs ICU, and fontconfig for presentations: see [System Requirements](https://docs.groupdocs.com/merger/python-net/system-requirements/) for every package and what it is for.
