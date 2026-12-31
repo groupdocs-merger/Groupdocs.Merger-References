@@ -17,7 +17,7 @@ public TextSplitOptions(string filePathFormat, int[] lineNumbers)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | lineNumbers | Int32[] | Line numbers for text splitting. |
 
 ### See Also
@@ -38,7 +38,7 @@ public TextSplitOptions(string filePathFormat, TextSplitMode mode, int[] lineNum
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | mode | TextSplitMode | Mode for text splitting. |
 | lineNumbers | Int32[] | Line numbers for text splitting. |
 

@@ -27,7 +27,7 @@ public sealed class ExternalResourceLoadingArgs
 | --- | --- |
 | [Data](../../groupdocs.merger.domain.options/externalresourceloadingargs/data) { get; set; } | Content to use instead of loading the resource. An empty array supplies empty content. |
 | [Skipped](../../groupdocs.merger.domain.options/externalresourceloadingargs/skipped) { get; set; } | Whether the resource is skipped. When true, [`Data`](./data) is ignored. |
-| [Uri](../../groupdocs.merger.domain.options/externalresourceloadingargs/uri) { get; } | The reference to the resource as the document carries it. |
+| [Uri](../../groupdocs.merger.domain.options/externalresourceloadingargs/uri) { get; } | The reference to the resource. |
 
 ### See Also
 

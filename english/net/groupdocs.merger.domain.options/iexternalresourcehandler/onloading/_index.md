@@ -21,7 +21,7 @@ public void OnLoading(ExternalResourceLoadingArgs args)
 
 ### Remarks
 
-May be called concurrently from worker threads of the document engines. Also called for resources carried inside the document (`data:`, `cid:`); skipping them removes them from the output. If the handler throws, the resource is skipped.
+May be called concurrently from worker threads of the document engines. Also called for resources carried inside the document (`data:`, `cid:`); skipping them removes them from the output. If the handler throws, the resource is skipped. For a word processing, HTML or MHTML document opened by file path, [`Uri`](../../externalresourceloadingargs/uri) of a relative reference is the absolute path it resolves to in the document's folder, not the reference as written, until a document is joined into the [`Merger`](../../../groupdocs.merger/merger).
 
 ### See Also
 

@@ -15,6 +15,10 @@ If true, no external resource is loaded except those matching [`WhitelistedResou
 public bool SkipExternalResources { get; set; }
 ```
 
+### Remarks
+
+For word processing, HTML and MHTML documents a relative reference is resolved against the document's base folder before this decision is made. The base folder is the folder of the file when the document is opened by file path, and a file joined by file path uses its own folder. A document opened or joined from a stream has no base folder, and neither has a file on a UNC share. Once a document has been joined, the merged result has no base folder either: a picture that is still a link in it is no longer resolved against the folder of the file it came from. A local file is external wherever it is, the document's own folder included: it loads only when this property is `false`, when it matches an entry of [`WhitelistedResources`](../whitelistedresources), or when [`ExternalResourceHandler`](../externalresourcehandler) allows it.
+
 ### See Also
 
 * interface [IResourceLoadingOptions](../../iresourceloadingoptions)

@@ -49,6 +49,10 @@ Saves the result document file to *filePath*.
 public IMerger Save(string filePath, bool useDefaultDirectory, ISaveOptions saveOptions = null)
 ```
 
+| Parameter | Description |
+| --- | --- |
+| filePath | The file path or name in case of default directory usage. When *useDefaultDirectory* is `false`, a relative path, including a bare file name, is resolved against the current directory. |
+
 ### See Also
 
 * interface [ISaveOptions](../../../groupdocs.merger.domain.options/isaveoptions)

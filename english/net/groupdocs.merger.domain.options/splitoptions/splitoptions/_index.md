@@ -17,7 +17,7 @@ public SplitOptions(string filePathFormat, int[] pageNumbers)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | pageNumbers | Int32[] | Page numbers. |
 
 ### See Also
@@ -38,7 +38,7 @@ public SplitOptions(string filePathFormat, int[] pageNumbers, SplitMode splitMod
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | pageNumbers | Int32[] | Page numbers. |
 | splitMode | SplitMode | The splitting mode of [`Mode`](../mode). |
 
@@ -61,7 +61,7 @@ public SplitOptions(string filePathFormat, int startNumber, int endNumber)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | startNumber | Int32 | The start page number. |
 | endNumber | Int32 | The end page number. |
 
@@ -83,7 +83,7 @@ public SplitOptions(string filePathFormat, int startNumber, int endNumber, Range
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. |
+| filePathFormat | String | The file path format e.g. 'c:/split{0}.doc' or 'c:/split{0}.{1}' with already pre-defined extension. A relative path, including a bare file name, is resolved against the current directory. |
 | startNumber | Int32 | The start page number. |
 | endNumber | Int32 | The end page number. |
 | mode | RangeMode | The range mode. |

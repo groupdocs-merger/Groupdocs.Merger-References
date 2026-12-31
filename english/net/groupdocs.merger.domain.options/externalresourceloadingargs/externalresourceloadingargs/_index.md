@@ -17,7 +17,7 @@ public ExternalResourceLoadingArgs(string uri)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uri | String | The reference to the resource as the document carries it. |
+| uri | String | The reference to the resource, as [`Uri`](../uri) returns it. |
 
 ### See Also
 

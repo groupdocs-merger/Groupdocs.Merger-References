@@ -1,7 +1,7 @@
 ---
 title: Uri
 second_title: GroupDocs.Merger for .NET API Reference
-description: The reference to the resource as the document carries it.
+description: The reference to the resource.
 type: docs
 weight: 40
 url: /net/groupdocs.merger.domain.options/externalresourceloadingargs/uri/
@@ -9,11 +9,15 @@ url: /net/groupdocs.merger.domain.options/externalresourceloadingargs/uri/
 
 ## ExternalResourceLoadingArgs.Uri property
 
-The reference to the resource as the document carries it.
+The reference to the resource.
 
 ```csharp
 public string Uri { get; }
 ```
+
+### Remarks
+
+For word processing, HTML and MHTML documents the reference is resolved against the document's base, so it is the location that would be loaded: a relative reference of a document opened by file path arrives as an absolute path in that document's folder, until a document is joined into the [`Merger`](../../../groupdocs.merger/merger). Otherwise it is the reference as the document engine offers it, which can be relative.
 
 ### See Also
 

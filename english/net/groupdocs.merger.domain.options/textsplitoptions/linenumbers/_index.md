@@ -15,6 +15,10 @@ Line numbers for text splitting.
 public int[] LineNumbers { get; }
 ```
 
+### Remarks
+
+Numbering starts at 1. A line ends with LF, CRLF or CR, and a line break at the end of the file does not start another line.
+
 ### See Also
 
 * class [TextSplitOptions](../../textsplitoptions)

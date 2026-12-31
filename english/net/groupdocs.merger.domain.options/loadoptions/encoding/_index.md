@@ -15,6 +15,10 @@ The encoding used when opening text-based files such as [`CSV`](../../../groupdo
 public Encoding Encoding { get; }
 ```
 
+### Remarks
+
+A text split or join keeps the file's bytes. The encoding only tells how wide a character is (one, two or four bytes) when the file has no byte order mark; a byte order mark in the file always decides. A split never converts its parts to this encoding. A join gives its result in the first input's encoding: a joined input whose byte order mark names another Unicode encoding is converted to it, and a joined input without a byte order mark is taken to be in it. Evaluation output is written by the engine and is not a byte copy of the file.
+
 ### See Also
 
 * class [LoadOptions](../../loadoptions)

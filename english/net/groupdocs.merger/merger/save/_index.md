@@ -75,7 +75,7 @@ public IMerger Save(string filePath, bool useDefaultDirectory, ISaveOptions save
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | The file path or name in case of default directory usage. |
+| filePath | String | The file path or name in case of default directory usage. When *useDefaultDirectory* is `false`, a relative path, including a bare file name, is resolved against the current directory. |
 | useDefaultDirectory | Boolean | Use the default directory from settings. |
 | saveOptions | ISaveOptions | The options for saving. |
 
